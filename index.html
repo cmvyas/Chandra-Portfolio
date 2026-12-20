@@ -44,16 +44,16 @@ main .st .card,main .st .hero-in,main .st .hint{pointer-events:auto}
 /* ---------- route map header ---------- */
 header{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;align-items:center;gap:16px;padding:12px clamp(12px,2vw,24px)}
 .brand{font-family:var(--round);font-weight:900;font-size:17px;background:#fff;border:2.5px solid var(--ink);border-radius:12px;padding:7px 12px;box-shadow:3px 3px 0 var(--ink);white-space:nowrap}
-.routemap{flex:1;position:relative;height:60px;background:#fff;border:2.5px solid var(--ink);border-radius:14px;box-shadow:3px 3px 0 var(--ink);min-width:0}
-.rline{position:absolute;left:34px;right:34px;top:27px;height:7px;background:var(--line);border-radius:4px;border:2px solid var(--ink)}
-.stop{position:absolute;top:32.5px;width:16px;height:16px;margin:-8px 0 0 -8px;border-radius:50%;background:#fff;border:2.5px solid var(--ink);padding:0;transition:transform .2s,background .2s}
+.routemap{flex:1;position:relative;height:72px;background:#fff;border:2.5px solid var(--ink);border-radius:14px;box-shadow:3px 3px 0 var(--ink);min-width:0}
+.rline{position:absolute;left:34px;right:34px;top:25.5px;height:7px;background:var(--line);border-radius:4px;border:2px solid var(--ink)}
+.stop{position:absolute;top:31px;width:16px;height:16px;margin:-8px 0 0 -8px;border-radius:50%;background:#fff;border:2.5px solid var(--ink);padding:0;transition:transform .2s,background .2s}
 .stop:hover{transform:scale(1.25)}
 .stop.on{background:var(--red)}
-.stop .tip{position:absolute;top:18px;left:50%;transform:translateX(-50%);line-height:1.2;white-space:nowrap;font-size:10.5px;font-weight:600;color:var(--ink);opacity:0;transition:opacity .2s;pointer-events:none}
+.stop .tip{position:absolute;top:20px;left:50%;transform:translateX(-50%);line-height:1.2;white-space:nowrap;font-size:10.5px;font-weight:600;color:var(--ink);opacity:0;transition:opacity .2s;pointer-events:none}
 .stop:hover .tip,.stop.on .tip{opacity:1}
 .stop:first-child .tip{left:-6px;transform:none}
 .stop:last-child .tip{left:auto;right:-6px;transform:none}
-.rtrain{position:absolute;top:5px;width:30px;height:15px;margin:0 0 0 -15px;background:#f3eddc;border:2.5px solid var(--ink);border-radius:5px 9px 4px 4px;box-shadow:inset 0 -4px 0 var(--red);transition:left .1s linear;pointer-events:none}
+.rtrain{position:absolute;top:6px;width:30px;height:15px;margin:0 0 0 -15px;background:#f3eddc;border:2.5px solid var(--ink);border-radius:5px 9px 4px 4px;box-shadow:inset 0 -4px 0 var(--red);transition:left .1s linear;pointer-events:none}
 .hdr-mail{white-space:nowrap}
 
 /* ---------- buttons ---------- */
